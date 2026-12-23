@@ -1,0 +1,1 @@
+import"./zh_TW.CSU74JMW.js";function s(o,e){const n=o.replace(/^\/|\/$/g,"").toLowerCase(),t=e.replace(/^\/|\/$/g,"").toLowerCase();return n===t}function r(...o){return o.join("/").replace(/\/+/g,"/")}function u(o){return a(`/posts/${o}/`)}function a(o){return r("","/feixiao-blog/",o)}export{u as g,s as p,a as u};
